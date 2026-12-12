@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://varifocal.github.io/projects/android/a13/kernels/">
-    <img src="./.github/readme-card.svg" width="100%" alt="kernel_samsung_a13" />
+    <img src="./.github/readme-card.svg" width="100%" alt="android_kernel_samsung_a13" />
   </a>
 </p>
 
